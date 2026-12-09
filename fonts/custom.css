@@ -1,0 +1,8 @@
+/* Our own name fonts (tool/fonts/custom.mjs). The browser downloads a font only when a page uses it. */
+@font-face{font-family:'Khmer Kbach Style';font-style:normal;font-weight:400;font-display:swap;src:url(custom/KhmerKbachStyle.woff?v=782889) format('woff')}
+@font-face{font-family:'Khmer OS Muol Light';font-style:normal;font-weight:400;font-display:swap;src:url(custom/KhmerOSMuolLight.woff?v=783979) format('woff')}
+@font-face{font-family:'Khmer OS Metal Chrieng';font-style:normal;font-weight:400;font-display:swap;src:url(custom/KhmerOSMetalChrieng.woff?v=783979) format('woff')}
+@font-face{font-family:'Khmer OS Classic';font-style:normal;font-weight:400;font-display:swap;src:url(custom/KhmerOSClassic.woff?v=783979) format('woff')}
+@font-face{font-family:'Khmer OS Niroth';font-style:normal;font-weight:400;font-display:swap;src:url(custom/KhmerOSNiroth.woff?v=783979) format('woff')}
+@font-face{font-family:'Khmer OS Wat Phnom';font-style:normal;font-weight:400;font-display:swap;src:url(custom/KhmerOSWatPhnom.woff?v=783980) format('woff')}
+@font-face{font-family:'Khmer OS Kien Svay';font-style:normal;font-weight:400;font-display:swap;src:url(custom/KhmerOSKienSvay.woff?v=783980) format('woff')}
